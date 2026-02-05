@@ -13,35 +13,112 @@
 	<link
 		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
 		rel="stylesheet" />
-	<link rel="stylesheet" href="style.css">
 	<script src="https://cdn.tailwindcss.com"></script>
+	<script id="tailwind-config">
+		tailwind.config = {
+			darkMode: "class",
+			theme: {
+				extend: {
+					colors: {
+						"primary": "#e8305e",
+						"background-light": "#fcf8f9",
+						"background-dark": "#211115",
+						"soft-beige": "#f9f5f2",
+					},
+					fontFamily: {
+						"display": ["Manrope", "sans-serif"]
+					},
+					borderRadius: {
+						"DEFAULT": "0.25rem",
+						"lg": "0.5rem",
+						"xl": "0.75rem",
+						"full": "9999px"
+					},
+				},
+			},
+		}
+	</script>
 	<title>Beauty Salon</title>
 
 </head>
 
-<body>
-	<header>
-		Logo
-		<h2>Readiance Salon</h2>
-		<nav>
-			<a href="">Services</a>
-			<a href="">Our Story</a>
-			<a href="">Testimonial</a>
-		</nav>
-		<button>Book Now</button>
-	</header>
-	<main>
-		<section id="hero">
-			<img src="./background-hero.png">
-			<h1>Reveal Your Natural Radiance</h1>
-			<p>Experience luxury beauty tratments tailored to you. Yout journey to self-care and professional pampering starts
-				here.</p>
-			<a href="#booking"
-				class="inline-block bg-pink-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-pink-600 transition">
-				Book Appointment
-			</a>
+<body class="mx-10">
+	<header class="sticky top-0 bg-white border-b border-gray-200 z-50 mb-3">
+		<div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center ">
 
+			<div class="flex items-center ml-14 gap-4">
+				<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" class="size-8 text-[#e8305e]">
+					<path
+						d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"
+						fill="currentColor"></path>
+				</svg>
+				<h2 class="font-semibold text-2xl">Readiance Salon</h2>
+			</div>
+			<nav class="hidden lg:flex gap-8 items-center ml-14">
+				<a href="" class="text-[#594f52] text-sm font-medium hover:text-[#e8305e]">Services</a>
+				<a href="" class="text-[#594f52] text-sm font-medium hover:text-[#e8305e]">Our Story</a>
+				<a href="" class="text-primary text-sm font-medium hover:text-[#e8305e]">Testimonial</a>
+				<button
+					class="bg-[#e8305e] rounded-lg px-6 py-2 text-white font-semibold transition-transform hover:scale-105"><span>Book
+						Now</span></button>
+			</nav>
+		</div>
+
+	</header>
+	<main class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+		<section id="hero" class="py-10 text-white">
+			<div
+				class="flex min-h-[560px] flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-xl items-center justify-center p-8 text-center relative overflow-hidden"
+				data-alt="Modern chic luxury beauty salon interior"
+				style='background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url("./background-hero.png");'>
+				<div class="max-w-2xl flex flex-col gap-4 animate-fade-in">
+					<h1 class="text-white text-5xl md:text-6xl font-bold leading-tight tracking-[-0.033em]">Reveal Your
+						Natural
+						Radiance</h1>
+					<p class="text-lg font-normal opacity-90">Experience luxury beauty tratments tailored to you. Yout journey
+						to self-care and
+						professional pampering
+						starts
+						here.</p>
+					<div class="flex flex-col sm:flex-row gap-4 mt-6 justify-center">
+						<button
+							class="flex min-w-[200px] cursor-pointer items-center justify-center rounded-lg h-14 px-8 bg-primary text-white text-lg font-bold tracking-wide hover:bg-primary/90 transition-all">
+							<span>Book Appointment</span>
+						</button>
+					</div>
+				</div>
 		</section>
+		</div>
+		<section class="my-14 border-b border-gray-200 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+			<article class="p-7 flex flex-col gap-4">
+				<h2 class="text-4xl font-bold leading-tight tracking-tight">Empowering Beauty Since 2010</h2>
+
+				<p>At Radiance Salon, we believe beauty is about more than just appearance—it's about confidence and self-care.
+					For over a decade, we've curated a sanctuary where every woman can feel heard, pampered, and transformed.</p>
+
+				<p>Our expert team uses only the finest organic and high-end products to ensure that your hair, skin, and nails
+					receive the premium treatment they deserve.</p>
+				<div class="flex justify-between mr-14">
+					<div class="flex justify-center gap-3 text-primary">
+						<span class="material-symbols-outlined text-[#e8305e]">verified</span>
+						<span class="font-semibold">Certified Pros</span>
+					</div>
+					<div class="flex justify-center gap-3 text-primary">
+						<span class="material-symbols-outlined text-primary">eco</span>
+						<span class="font-semibold">Organic Products</span>
+					</div>
+				</div>
+			</article>
+			<div class="grid grid-cols-2 gap-4">
+				<div class="h-64 bg-cover bg-center rounded-2xl" data-alt="Stylist working on client hair"
+					style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6ziHujLOt1yULKIP28ECBjwcgxyMjPiS0mAYLx5kUBahvyJHub3dXYdWMzTR4flekKR_Rfze12FWtew99DZ8Wb7hb_pJvv_D2KvKI08Y8vz1WllkIlcsEv8gAsaCOj1-_pG4LwB2ys4wYKEUgcIROHi1F5HNxor2vvflG0TevW2s4cfWkt0JFhMFyw1aXlm1PzIUF-mVx7M1WM6LMItARlcynup3XG8nN0jgFHAkffu99z93vzDYNDfVkIGv-FSW9LgnYBfgZ0CU");'>
+				</div>
+				<div class="h-64 bg-cover bg-center rounded-2xl translate-y-8" data-alt="Close up of luxury beauty products"
+					style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuABEGyUUA9_ZVFp0KvN4FxNJ-w9wfGEHUIwkncfKpGLDqkjHAg04UhwuY17wD5qhiAucvRDKV11VqtWneLt9-XKDMAMMve__29xA-maD8z4Mjv8Po1gtT8F035OHZR5J04IiGkPf9v3WZML6XMvhzkoYdNn3Ls3gwHSLILVaBmgQt6-x5e4oL8KnIytxxoEV_aue6pt0DtUHah1nkZVzbX4YG0Tk7a-owzG8dwijhidAbLHRZwAYjxfK-mRY8-bAFDFsMO9IxN_w9c");'>
+				</div>
+			</div>
+		</section>
+
 	</main>
 	<footer></footer>
 </body>
