@@ -38,12 +38,21 @@
 			},
 		}
 	</script>
+	<style>
+		body {
+			font-family: 'Manrope', sans-serif;
+		}
+
+		.material-symbols-outlined {
+			font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+		}
+	</style>
 	<title>Beauty Salon</title>
 
 </head>
 
 <body class="mx-10 bg-[#fcf8f9]">
-	<header class="sticky top-0 bg-white border-b border-gray-200 z-50 mb-3">
+	<header class="sticky top-0 bg-white/90 border-b border-gray-200 z-50 mb-3 backdrop-blur-md">
 		<div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center ">
 
 			<div class="flex items-center ml-14 gap-4">
@@ -93,7 +102,8 @@
 		<!-- Our Section -->
 		<section class="py-10 border-b border-gray-200 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 			<article class="p-7 flex flex-col gap-5">
-				<h2 class="text-4xl font-bold leading-tight tracking-tight">Empowering Beauty Since 2010</h2>
+				<h2 class="text-[#1b0e11] dark:text-white text-4xl font-black leading-tight tracking-tight">Empowering Beauty
+					Since 2010</h2>
 
 				<p>At Radiance Salon, we believe beauty is about more than just appearance—it's about confidence and self-care.
 					For over a decade, we've curated a sanctuary where every woman can feel heard, pampered, and transformed.</p>
@@ -122,63 +132,152 @@
 		</section>
 
 		<!-- Services-Section -->
-
 		<section class="py-10">
 			<div class="flex flex-col gap-3">
-				<div class="w-1/2 flex flex-col gap-5 text-center m-auto py-6">
-					<h2 class="text-4xl font-semibold">Our Signature Services</h2>
+				<div class="w-2/3 flex flex-col gap-10 text-center m-auto py-6">
+					<h2 class="text-[#1b0e11] dark:text-white text-4xl font-black leading-tight tracking-tight
+					">Our Signature
+						Services</h2>
 					<p>Discover our range of profesional treatments designed to enhance your natural look.</p>
 				</div>
 
-				<div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-4">
-
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 px-14">
+					<!-- Hair -->
 					<article
-						class="p-4 border-2 border-solid bg-white transition-transform hover:shadow-lg hover:-translate-y-4 rounded-2xl">
+						class="flex flex-col gap-3 p-3 border-2 border-solid bg-white transition-transform hover:shadow-lg hover:-translate-y-4 rounded-2xl">
 						<div class="h-64 bg-cover bg-center rounded-2xl"
 							style='background-image: url("https://limelitesalonandspa.com/wp-content/uploads/2022/11/image-45.png");'>
 						</div>
-						<div class="py-4 flex justify-between">
-							<h3 class="text-2xl font-semibold">Hear Desing</h3>
-							<small class="text-lg font-bold text-[#E8305E]">From $50</small>
+						<div class="flex justify-between">
+							<h3 class="text-lg font-semibold">Hear Desing</h3>
+							<small class="text-sm font-semibold text-[#E8305E]">From $50</small>
 						</div>
-						<p class="text-lg">Precision curs, custom coloring, and professional styling to
+						<p class="text-xs">Precision curs, custom coloring, and professional styling to
 							your face shape and
 							lifestyle.</p>
 						<button
-							class="w-full my-3 border-primary/30 border-2 text-xl text-center px-4 py-2 rounded-xl hover:bg-primary hover:text-white">
+							class="w-full border-2 border-primary/20 text-primary text-md text-center px-4 rounded-lg hover:bg-primary hover:text-white">
 							Details
 						</button>
 					</article>
-
+					<!-- Nail -->
 					<article
-						class="p-4 border-2 border-solid bg-white transition-transform hover:shadow-lg hover:-translate-y-4 rounded-2xl">
+						class="flex flex-col gap-3 p-3 border-2 border-solid bg-white transition-transform hover:shadow-lg hover:-translate-y-4 rounded-2xl">
 						<div class="h-64 bg-cover bg-center rounded-2xl"
 							style="background-image: url('https://m.media-amazon.com/images/I/71mCOMmpIxL.jpg');">
 						</div>
-						<div class="py-4 flex justify-between">
-							<h3 class="text-2xl font-semibold">Nail Artistry</h3>
-							<small class="text-lg font-bold text-[#E8305E]">From $30</small>
+						<div class="flex justify-between">
+							<h3 class="text-lg font-semibold">Nail Artistry</h3>
+							<small class="text-sm font-semibold text-[#E8305E]">From $30</small>
 						</div>
-						<p class="text-lg">Lexury manicures and pedicures with non-toxic polishes and custom creative nail art
+						<p class="text-xs">Lexury manicures and pedicures with non-toxic polishes and custom creative nail art
 							designs.</p>
 						<button
-							class="w-full my-3 border-primary/30 border-2 text-xl text-center px-4 py-2 rounded-xl hover:bg-primary hover:text-white">Details</button>
+							class="w-full border-2 border-primary/20 text-primary text-md text-center px-4 rounded-lg hover:bg-primary hover:text-white">
+							Details
+						</button>
 					</article>
-
+					<!-- Makeup -->
 					<article
-						class="p-4 border-2 border-solid bg-white transition-transform hover:shadow-lg hover:-translate-y-4 rounded-2xl">
+						class="flex flex-col gap-4 p-4 border-2 border-solid bg-white transition-transform hover:shadow-lg hover:-translate-y-4 rounded-2xl">
 						<div class="h-64 bg-cover bg-center rounded-2xl"
 							style="background-image: url('https://i.pinimg.com/736x/f1/3d/e5/f13de533c3f1f1110e3f9f0ed05e8ef7.jpg');">
 						</div>
-						<div class="py-4 flex justify-between">
-							<h3 class="text-2xl font-semibold">Makeup Art</h3>
-							<small class="text-lg font-bold text-[#E8305E]">From $45</small>
+						<div class="flex justify-between">
+							<h3 class="text-lg font-semibold">Makeup Art</h3>
+							<small class="text-sm font-semibold text-[#E8305E]">From $45</small>
 						</div>
-						<p class="text-lg">Professional aplication for weddings,events, our a night out. We highlight your best
+						<p class="text-xs">Professional aplication for weddings,events, our a night out. We highlight your best
 							features.</p>
 						<button
-							class="w-full my-3 border-primary/30 border-2 text-xl text-center px-4 py-2 rounded-xl hover:bg-primary hover:text-white">Details</button>
+							class="w-full border-2 border-primary/20 text-primary text-md text-center px-4 rounded-lg hover:bg-primary hover:text-white">
+							Details
+						</button>
 					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Testimonials Section -->
+		<section class="bg-[#f9f5f2] rounded-2xl p-10 flex flex-col gap-9">
+			<h2 class="text-[#1b0e11] dark:text-white text-4xl font-black leading-tight tracking-tight text-center">What
+				Our
+				Clients Say
+			</h2>
+			<div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+				<article class="bg-white p-8 flex flex-col gap-6 rounded-2xl">
+					<div>
+						<span class="material-symbols-outlined fill-1">star</span>
+						<span class="material-symbols-outlined fill-1">star</span>
+						<span class="material-symbols-outlined fill-1">star</span>
+						<span class="material-symbols-outlined fill-1">star</span>
+						<span class="material-symbols-outlined fill-1">star</span>
+					</div>
+					<p class="italic text-lg font-medium">"The most relaxing experience I've ever had in a salon. My hair has
+						never
+						looked
+						healthier
+						and the
+						atmosphere is just magical."</p>
+					<div class="flex gap-5">
+						<img class="w-12 rounded-full"
+							src="https://imgcdn.stablediffusionweb.com/2025/1/27/9257f9fc-948a-448c-acc6-d8dfdcc485ca.jpg"
+							alt="Photo">
+						<div class="flex flex-col">
+							<span class="text-primary">Jose Martinez</span>
+							<span class="text-sm">Loyal Client</span>
+						</div>
+
+					</div>
+				</article>
+
+				<article class="bg-white p-8 flex flex-col gap-6 rounded-2xl">
+					<div>
+						<span class="material-symbols-outlined fill-1">star</span>
+						<span class="material-symbols-outlined fill-1">star</span>
+						<span class="material-symbols-outlined fill-1">star</span>
+						<span class="material-symbols-outlined fill-1">star</span>
+						<span class="material-symbols-outlined fill-1">star</span>
+					</div>
+					<p class="italic text-lg font-medium">"I came in for wedding trial makeup and was blown away. The team really
+						listened to what I wanted and made me feel stunning."</p>
+					<div class="flex gap-5">
+						<img class="w-12 rounded-full"
+							src="https://d2v5dzhdg4zhx3.cloudfront.net/web-assets/images/storypages/short/linkedin-profile-picture-maker/dummy_image/thumb/004.webp"
+							alt="Photo">
+						<div class="flex flex-col">
+							<span class="text-primary">Juanita Gutierrez</span>
+							<span class="text-sm">Bridal Client</span>
+						</div>
+
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<!-- CTA Section -->
+		<section>
+			<h2>Ready fro a Glow-up?</h2>
+			<p>Schedule your session today and step into the radiant version of yourself. We're open Monday to Saturday.</p>
+			<div>
+				<div>
+					<button><img class="w-5 h-5" src="./calendar-icon_34471.png" alt="icon-calendar"> Book Online</button>
+				</div>
+				<div>
+
+					<button><svg class="w-5 h-5" enable-background="new 0 0 512 512" id="Layer_1" version="1.1"
+							viewBox="0 0 512 512" xml:space="preserve" xmlns="http://www.w3.org/2000/svg"
+							xmlns:xlink="http://www.w3.org/1999/xlink">
+							<g>
+								<path
+									d="M500.4,241.8c-0.6,63.4-16.9,113-50.8,156.1c-36.4,46.3-83.8,75.7-141.8,87.6   c-44.8,9.1-88.4,5.1-131.2-10.4c-9.5-3.5-18.8-7.6-27.7-12.5c-2.7-1.5-5-1.7-8-0.7c-40.5,13.1-81.1,26.1-121.7,39   c-1.8,0.6-4.2,2.3-5.6,1c-1.6-1.6,0.4-4,1-5.9c8.1-24.1,16.2-48.3,24.4-72.4c5-14.7,9.8-29.3,15-43.9c1.4-3.8,0.9-6.7-1.2-10.2   c-10.3-17.6-17.9-36.4-23.3-56.1c-10.1-37-11.2-74.4-3.3-111.8c8.6-40.8,26.6-77.2,54.3-108.6c33.5-38,74.8-63.1,123.9-75.2   c31.3-7.7,62.9-8.9,94.7-3.7c41.6,6.8,79.1,23.3,111.8,49.9c34,27.7,58.8,62.1,74.4,103.4C493.9,189.7,500.7,226.2,500.4,241.8z    M74.6,441.5c24.8-8,48.5-15.6,72-23.3c3.1-1,5.6-0.8,8.3,1c9,6,18.7,10.8,28.7,15c32.5,13.8,66.3,18.8,101.2,14.3   c42.8-5.5,80.4-22.7,112-52.6c39.8-37.7,61.1-83.9,63-138.5c1.8-53.5-15.4-100.5-51.3-140.4c-34.1-37.9-76.9-59.5-127.4-64.9   c-43.9-4.7-85,4.8-123,27.6c-32.5,19.6-57.4,46.3-74.7,80c-19.1,37.1-25.6,76.5-20.1,117.8c4.1,31.2,15.3,59.9,33.3,85.7   c2,2.9,2.6,5.3,1.4,8.7c-3.7,10.2-7,20.5-10.5,30.7C83.3,415.2,79.2,427.8,74.6,441.5z"
+									fill="#51C85D" />
+								<path
+									d="M141,194.7c0.5-23.8,8.9-41.5,24.8-55.6c5.1-4.6,11.4-6.6,18.5-5.6c3,0.4,6,0.7,9,0.5   c5.6-0.3,9.4,2.4,11.3,7.3c6.7,17.4,13.2,34.8,19.7,52.3c2.2,6-1.6,10.7-4.8,15c-3.7,5.1-8.2,9.6-12.6,14.1   c-4.5,4.6-5.1,7.2-2,12.8c18.1,32.9,43.5,58.2,78,73.8c1.2,0.5,2.4,1.2,3.6,1.8c4.6,2.1,8.7,1.6,12.2-2.4   c6.4-7.5,13.4-14.4,19.3-22.3c3.9-5.2,6.6-6.1,12.5-3.5c17.6,7.6,34.1,17.2,50.9,26.5c3.1,1.7,4.2,4.3,4.1,7.9   c-0.9,29.5-17.8,44.9-47.5,51.7c-14.4,3.3-27.7-0.3-40.9-5.1c-27.7-10-54.4-21.8-76.8-41.6c-17.8-15.8-33.5-33.4-46.8-53.1   c-10.2-15.2-20.8-30.1-26.7-47.8C143.4,212,140.9,202.4,141,194.7z"
+									fill="#51C85D" />
+							</g>
+						</svg> Whatsapp</button>
 				</div>
 			</div>
 		</section>
