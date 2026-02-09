@@ -51,35 +51,43 @@
 
 <body class="bg-[#fcf8f9]">
 	<header class="sticky top-0 bg-white/90 border-b border-gray-200 z-50 mb-3 backdrop-blur-md">
-		<div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center ">
-
-			<div class="flex items-center ml-14 gap-4">
-				<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" class="size-8 text-[#e8305e]">
+		<div class="max-w-7xl mx-auto px-20 py-3 flex justify-between items-center ">
+			<div class="flex items-center gap-4">
+				<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" class="size-7 text-[#e8305e]">
 					<path
 						d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"
 						fill="currentColor"></path>
 				</svg>
-				<h2 class="font-semibold text-2xl">Readiance Salon</h2>
+				<h2 class="font-bold text-lg">Readiance Salon</h2>
 			</div>
-			<nav class="hidden lg:flex gap-8 items-center ml-14">
+			<nav class="hidden lg:flex gap-8 items-center ml-14 text-sm">
 				<a href="" class="text-[#594f52] text-sm font-medium hover:text-[#e8305e]">Gallery</a>
 				<a href="" class="text-[#594f52] text-sm font-medium hover:text-[#e8305e]">Services</a>
 				<a href="" class="text-primary text-sm font-medium hover:text-[#e8305e]">About</a>
 				<button
-					class="bg-[#e8305e] rounded-lg px-6 py-2 text-white font-semibold transition-transform hover:scale-105"><span>Sign
+					class="bg-[#e8305e] rounded-lg px-6 py-2 text-white font-semibold transition-transform hover:scale-105 shadow-2xl"><span>Sign
 						in</span></button>
 			</nav>
 		</div>
 
 	</header>
-	<main>
-		<h1>Book Your Transformation</h1>
-		<p>Personalized beauty experiences tailored to your unique style.</p>
-		<nav>
-			<ul>
-				<li><a href="#services">Select Service</a></li>
-				<li><a href="#time">Choose Time</a></li>
-				<li><a href="#details">Your Details</a></li>
+	<main class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+		<div class="flex flex-col gap-2 py-6">
+			<h1 class="text-3xl font-black">Book Your Transformation</h1>
+			<p class="text-primary">Personalized beauty experiences tailored to your unique style.</p>
+		</div>
+		<nav class="border-b border-gray-200 text-sm">
+			<ul class="flex gap-7">
+				<li><a class="flex gap-2 py-3 border-b-2 border-primary" href="#services"><span
+							class="flex h-6 w-6 items-center justify-center rounded-full bg-primary text-[10px] text-white">1</span><span
+							class="font-bold">Select
+							Service</span></a></li>
+				<li><a class="flex gap-2 py-3 hover:border-b-2 hover:border-bg-[#e7d0d6]" href="#time"><span
+							class="flex h-6 w-6 items-center justify-center rounded-full bg-[#e7d0d6] dark:bg-[#3a262a] text-[10px] text-[#974e60]">2</span>
+						<span class="text-[#974e60] font-bold">Choose Time</span></a></li>
+				<li><a class="flex gap-2 py-3 hover:border-b-2 hover:border-bg-[#e7d0d6]" href="#details"><span
+							class="flex h-6 w-6 items-center justify-center rounded-full bg-[#e7d0d6] dark:bg-[#3a262a] text-[10px] text-[#974e60]">3</span>
+						<span class="text-sm text-[#974e60] font-bold">Your Details</span></a></li>
 			</ul>
 		</nav>
 
