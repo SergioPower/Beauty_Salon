@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+		rel="stylesheet" />
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet" />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+		rel="stylesheet" />
+	<script src="https://cdn.tailwindcss.com"></script>
+	<script id="tailwind-config">
+		tailwind.config = {
+			darkMode: "class",
+			theme: {
+				extend: {
+					colors: {
+						"primary": "#e8305e",
+						"background-light": "#f8f6f6",
+						"background-dark": "#211115",
+					},
+					fontFamily: {
+						"display": ["Manrope", "sans-serif"]
+					},
+					borderRadius: {
+						"DEFAULT": "0.25rem",
+						"lg": "0.5rem",
+						"xl": "0.75rem",
+						"full": "9999px"
+					},
+				},
+			},
+		}
+	</script>
+	<style>
+		body {
+			font-family: 'Manrope', sans-serif;
+		}
+
+		.custom-scrollbar::-webkit-scrollbar {
+			width: 4px;
+		}
+
+		.custom-scrollbar::-webkit-scrollbar-track {
+			background: transparent;
+		}
+
+		.custom-scrollbar::-webkit-scrollbar-thumb {
+			background: #e7d0d6;
+			border-radius: 10px;
+		}
+	</style>
+	<title>Reservar Cita</title>
+	<meta name="description" content="Reserva tu cita online. Rápido, sencillo y seguro.">
+
+</head>
+
+<body class="bg-background-light box-border">
+	<header class="sticky top-0 bg-white/90 border-b border-gray-200 z-50 mb-3 backdrop-blur-md">
+		<div class="max-w-7xl mx-auto px-20 py-2 flex justify-between items-center ">
+			<div class="flex items-center gap-4">
+				<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" class="size-7 text-[#e8305e]">
+					<path
+						d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"
+						fill="currentColor"></path>
+				</svg>
+				<h2 class="font-bold text-lg">Readiance Salon</h2>
+			</div>
+			<nav class="hidden lg:flex gap-8 items-center ml-14 text-sm">
+				<a href="" class="text-[#594f52] text-sm font-medium hover:text-[#e8305e]">Gallery</a>
+				<a href="" class="text-[#594f52] text-sm font-medium hover:text-[#e8305e]">Services</a>
+				<a href="" class="text-primary text-sm font-medium hover:text-[#e8305e]">About</a>
+				<button
+					class="bg-[#e8305e] rounded-lg px-6 py-2 text-white font-semibold transition-transform hover:scale-105 shadow-2xl"><span>Sign
+						in</span></button>
+			</nav>
+		</div>
+
+	</header>
+	<main class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+		<div class="flex flex-col gap-2 py-6">
+			<h1 class="text-3xl font-black">Book Your Transformation</h1>
+			<p class="text-primary">Personalized beauty experiences tailored to your unique style.</p>
+		</div>
+		<nav class="border-b border-gray-200 text-sm">
+			<ul class="flex gap-7">
+				<li><a class="flex gap-2 py-3 border-b-2 border-primary" href="#services"><span
+							class="flex h-6 w-6 items-center justify-center rounded-full bg-primary text-[10px] text-white">1</span><span
+							class="font-bold">Select
+							Service</span></a></li>
+				<li><a class="flex gap-2 py-3 hover:border-b-2 hover:border-bg-[#e7d0d6]" href="#calendar"><span
+							class="flex h-6 w-6 items-center justify-center rounded-full bg-[#e7d0d6] dark:bg-[#3a262a] text-[10px] text-[#974e60]">2</span>
+						<span class="text-[#974e60] font-bold">Choose Time</span></a></li>
+				<li><a class="flex gap-2 py-3 hover:border-b-2 hover:border-bg-[#e7d0d6]" href="#details"><span
+							class="flex h-6 w-6 items-center justify-center rounded-full bg-[#e7d0d6] dark:bg-[#3a262a] text-[10px] text-[#974e60]">3</span>
+						<span class="text-sm text-[#974e60] font-bold">Your Details</span></a></li>
+			</ul>
+		</nav>
+
+		<!-- Step 1: Services -->
+		<section id="services">
+			<header class="py-5 flex justify-between">
+				<h2 class="text-xl font-bold">Step 1: Choose a Service</h2>
+				<span class="px-2 py-1 bg-[#e7d0d6] text-[#974e60] text-sm rounded-full font-medium">Top Rated</span>
+			</header>
+			<!-- Cards -->
+			<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+
+				<article
+					class="bg-white flex flex-col gap-3 p-3 cursor-pointer rounded-lg border-2 border-transparent hover:border-gray-300 shadow-sm transition-colors">
+					<div class="relative isolate h-48 bg-cover bg-center rounded-lg"
+						style="background-image: url('https://i.pinimg.com/originals/6c/bd/ee/6cbdee4d0050fff77ef812ea51a2ce4c.jpg');">
+
+						<img class="size-7 absolute top-2 right-2" src="../assets/form/check_14026999.png" alt="checked icon">
+					</div>
+					<h3 class="font-bold">Signature Haircut & Style</h3>
+					<p class="text-xs">Includes consultation, wash, customized cut, and blowout.</p>
+					<p class="text-xs text-primary">60 mins • $85</p>
+				</article>
+
+				<article
+					class="bg-white flex flex-col gap-3 p-3 cursos pointer rounded-lg border-2 border-transparent hover:border-gray-300 shadow-sm transition-colors">
+					<div class="relative isolate h-48 bg-cover bg-center rounded-lg"
+						style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuB7G5JxhAezMS9-r-FyMEGqxNiuhnRycvFWezKiSxXMHRHvlszllHZXqRZjlvsnUjjJP-jyM9uW-Af-o_EFwivSDkw_0WtsFeoPq1Qe0uVFYUKdxE4h7YIjL31V2xe6U8uYeT_MrT1hzkBUF5LTV9zZ1YeeHkpu9eq-LJIN9ym21cr3x6VTYOwpIJIvIDYi_Wsrvbbsvkaj__vaAFHERMKxjSFmsUJlCRa-pu3PuOL-YoAfb9c14iiGrOO_wXncRX68MmGtDrvmoWQ&quot;);">
+						<img class="size-5 absolute top-2 right-2" src="../assets/form/check_14026999.png" alt="checked icon">
+					</div>
+					<h3 class="font-bold">Lex Gel Manicure</h3>
+					<p class="text-xs">Premium gel aplication with detailed cuticle care.</p>
+					<p class="text-xs text-primary">45 mins • $45</p>
+				</article>
+
+				<article
+					class="bg-white flex flex-col gap-3 p-3 cursos pointer rounded-lg border-2 border-transparent hover:border-gray-300 shadow-sm transition-colors">
+					<div class="relative isolate h-48 bg-cover bg-center rounded-lg"
+						style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuB4D8xrmDRE_pp6KxKSO-2dGleV42LaHolAW-q9X0vOBGyIT11UoLK5wHiyHWc8-lgSHhTvVAQxTU7xrsY0c5nFka8wXP_mZGX7jJsOIG1fyd1Xg143HDl87_HsXjsqEpu7g4E-SCdYEqgPSb2Yjgrdp555XvlgqCGYaqgMEVvBlkYYYM9JxEWcwirWJIHPDOZ6eUH2JhpPekOdDNqTVghLlSBo5_M4VSAIBrbE-qVtkGH2OKyCO-_NF3BSzK2HLbRGXxsk-X4IPXs&quot;);">
+						<img class="size-5 absolute top-2 right-2" src="../assets/form/check_14026999.png" alt="checked icon">
+					</div>
+					<h3 class="font-bold">HydraGlow Facial</h3>
+					<p class="text-xs">Deep cleansing and hydration for a radiant complexion.</p>
+					<p class="text-xs text-primary">75 mins • $120</p>
+				</article>
+
+				<article
+					class="bg-white flex flex-col gap-3 p-3 cursos pointer rounded-lg border-2 border-transparent hover:border-gray-300 shadow-sm transition-colors">
+					<div class="relative isolate h-48 bg-cover bg-center rounded-lg"
+						style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuC2gNeYdmlfw-VcIFsUi7APLOLOBEDMpuC50VGM5JlrN1OvHxw6Ccw6nusP5wHYAgWeHI9-oc-UUDr82fCbto67JMjt1BJYpZdXV3tl0Kr2wvrQU6qNLoCUMEUINUlNJ8DozbEWTOSPA0eDpMmlNAf5RiYSyltFmTIN-t2GMxmWZdpUjGNjks39zV51GLB_YEpIWrkvoZlvfFDRCGklryoiaNGhhXnDyTX0iU77E3EtDKaDwjj4mNroGxcMDXa_sE1YWw5r-kFcFaA&quot;);">
+						<img class="size-5 absolute top-2 right-2" src="../assets/form/check_14026999.png" alt="checked icon">
+					</div>
+					<h3 class="font-bold">Evening Glam Makeup</h3>
+					<p class="text-xs">Full glam look including premium lash application.</p>
+					<p class="text-xs text-primary">60 mins • $95</p>
+				</article>
+			</div>
+		</section>
+
+		<!-- Step 2: Time Selection -->
+		<section id="calendar" class="w-full border-b border-gray-200 py-20">
+			<header class="py-5">
+				<h2 class="text-xl font-bold">Step 2: Choose Time</h2>
+			</header>
+
+			<div class="bg-white border rounded-lg flex flex-col sm:flex-row gap-5 p-4">
+				<!-- Calendar -->
+				<div class="w-full ">
+					<header class="py-3 flex justify-between">
+						<h4 class="font-bold">October 2026</h4>
+						<div class="flex gap-2">
+							<button class="p-1 hover:bg-background-light dark:hover:bg-background-dark rounded-full"><span
+									class="material-symbols-outlined">chevron_left</span></button>
+							<button class="p-1 hover:bg-background-light dark:hover:bg-background-dark rounded-full"><span
+									class="material-symbols-outlined">chevron_right</span></button>
+						</div>
+					</header>
+					<!-- days -->
+					<div class="grid grid-cols-7 text-center text-sm font-bold ">
+						<span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+					</div>
+					<!-- numder days -->
+					<div id="calendar_days" class="grid grid-cols-7 text-center text-sm">
+						<input type="radio" id="num1" name="numero" value="28" hidden><label
+							class="cursor-pointer hover:bg-gray-200 rounded-lg py-2" for="num1">28</label>
+						<input type="radio" id="num2" name="numero" value="29" hidden><label
+							class="cursor-pointer hover:bg-gray-200 rounded-lg py-2" for="num2">29</label>
+						<input type="radio" id="num3" name="numero" value="30" hidden><label
+							class="cursor-pointer hover:bg-gray-200 rounded-lg py-2" for="num3">30</label>
+						<input type="radio" id="num4" name="numero" value="31" hidden><label
+							class="cursor-pointer hover:bg-gray-200 rounded-lg py-2" for="num4">31</label>
+						<input type="radio" id="num5" name="numero" value="1" hidden><label
+							class="cursor-pointer hover:bg-gray-200 rounded-lg py-2" for="num5">1</label>
+						<input type="radio" id="num6" name="numero" value="2" hidden><label
+							class="cursor-pointer hover:bg-gray-200 rounded-lg py-2" for="num6">2</label>
+						<input type="radio" id="num7" name="numero" value="3" hidden><label
+							class="cursor-pointer hover:bg-gray-200 rounded-lg py-2" for="num7">3</label>
+						<input type="radio" id="num8" name="numero" value="4" hidden><label
+							class="cursor-pointer bg-primary text-white rounded-lg py-2" for="num8">4</label>
+					</div>
+				</div>
+				<!-- Available Time Slots -->
+				<div class="sm:w-64">
+					<h4 class="font-bold text-sm mb-4 text-primary tracking-wider">AVAILABLE SLOTS</h4>
+					<div class="grid grid-cols-2 sm:grid-cols-1 gap-2 max-h-[250px] overflow-y-auto custom-scrollbar pr-2">
+						<input type="radio" id="time1" name="time" value="10:00 AM" hidden><label
+							class="cursor-pointer w-full text-sm text-center border rounded-lg py-2 border-primary font-bold text-primary bg-primary/10"
+							for="time1">10:00
+							AM</label>
+						<input type="radio" id="time2" name="time" value="11:00 AM" hidden><label
+							class="cursor-pointer w-full text-sm text-center border rounded-lg py-2 hover:border-primary/50"
+							for="time2">11:00
+							AM</label>
+						<input type="radio" id="time3" name="time" value="12:00 PM" hidden><label
+							class="cursor-pointer w-full text-sm text-center border rounded-lg py-2 hover:border-primary/50"
+							for="time3">12:00
+							PM</label>
+						<input type="radio" id="time4" name="time" value="1:00 PM" hidden><label
+							class="cursor-pointer w-full text-sm text-center border rounded-lg py-2 hover:border-primary/50"
+							for="time4">1:00
+							PM</label>
+						<input type="radio" id="time5" name="time" value="2:00 PM" hidden><label
+							class="cursor-pointer w-full text-sm text-center border rounded-lg py-2 hover:border-primary/50"
+							for="time5">2:00
+							PM</label>
+						<input type="radio" id="time6" name="time" value="3:00 PM" hidden><label
+							class="cursor-pointer w-full text-sm text-center border rounded-lg py-2 hover:border-primary/50"
+							for="time6">3:00
+							PM</label>
+						<input type="radio" id="time7" name="time" value="4:00 PM" hidden><label
+							class="cursor-pointer w-full text-sm text-center border rounded-lg py-2 hover:border-primary/50"
+							for="time7">4:00
+							PM</label>
+						<input type="radio" id="time8" name="time" value="5:00 PM" hidden><label
+							class="cursor-pointer w-full text-sm text-center border rounded-lg py-2 hover:border-primary/50"
+							for="time8">5:00
+							PM</label>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Step 3: User Details -->
+		<section id="details" class="mb-10">
+			<header class="py-5">
+				<h2 class="text-xl font-bold">Step 3: Your Details</h2>
+			</header>
+
+			<form action="submit">
+				<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-6">
+					<div class="flex flex-col">
+						<label class="text-sm font-bold" for="full_name">Full Name</label>
+						<input class="bg-white p-2 rounded-lg border focus:outline-primary" type="text" id="full_name"
+							name="full_name" required placeholder="Jane Doe">
+					</div>
+
+					<div class="flex flex-col">
+						<label class="text-sm font-bold" for="email">Email Address</label>
+						<input class="bg-white p-2 rounded-lg border focus:outline-primary" type="email" name="email" id="email"
+							required placeholder="jane.doe@example.com">
+					</div>
+
+					<div class="flex flex-col">
+						<label class="text-sm font-bold" for="phone">Phone Number</label>
+						<input class="bg-white p-2 rounded-lg border focus:outline-primary" type="tel" name="phone" id="phone"
+							required placeholder="+1 234 567 8901">
+					</div>
+
+					<div class="flex flex-col">
+						<label class="text-sm font-bold" for="message">Special Requests (Optional)</label>
+						<input class="bg-white p-2 rounded-lg border focus:outline-primary" type="text" name="message" id="message"
+							placeholder="e.g scalp massage">
+					</div>
+				</div>
+
+				<button
+					class="w-full md:w-1/3 my-5 text-center bg-primary text-white py-4 font-bold rounded-xl shadow-xl shadow-primary/30 hover:scale-[1.01] transition-all"
+					type="submit">Confirm
+					Appointment
+					-></button>
+			</form>
+		</section>
+
+		<!-- aside section -->
+		<aside class="bg-white p-5 rounded-xl shadow-xl">
+			<h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+				<span class="material-symbols-outlined text-primary">event_note</span>
+				Booking Summary
+			</h3>
+			<!-- ticket -->
+			<div>
+				<section id="services" class="border-b border-gray-200 py-5">
+					<h4 class="text-xs text-primary tracking-wider font-bold mb-2">SERVICE</h4>
+					<div id="1">
+						<div class="flex justify-between">
+							<span name="name_service" class="font-bold">Signature Haircut &Style</span>
+							<span class="font-bold text-primary">$<span name="price_service">85.00</span>
+							</span>
+						</div>
+						<p class="text-primary text-sm">
+							<span name="time_services">60</span> mins
+						</p>
+
+					</div>
+				</section>
+
+				<section class="py-5 border-b border-gary-200">
+					<h4 class="text-xs text-primary tracking-wider font-bold mb-2">DATE & TIME</h4>
+					<div id="time" class="flex justify-between">
+						<p class="font-bold"><span name="date">Oct 5,2023</span> • <span name="time">09:00</span><span
+								name="hour">AM</span></p>
+						<a href="#calendar" class="text-xs text-primary font-bold hover:underline">Change</a>
+					</div>
+				</section>
+
+				<section id="total" class="py-5 text-xl flex justify-between">
+					<span class="font-bold ">Total Price</span>
+					<p class="font-bold">
+						$<span name="total_price">85.00</span>
+					</p>
+				</section>
+
+				<p class="italic text-xs text-[#974e60] text-center">Taxes and gratuity not included in price summary.</p>
+
+				<!-- Secure Booking Benefits -->
+				<section id="sure_booking" class="bg-background-light p-4 my-8 rounded-lg">
+					<p><span class="material-symbols-outlined text-primary text-lg">verified_user</span> Secure Booking</p>
+
+					<p><span class="material-symbols-outlined text-primary text-lg">verified_user</span> Free cancellation up to
+						24h</p>
+
+					<p><span class="material-symbols-outlined text-primary text-lg">history_edu</span> Professional Stylists</p>
+				</section>
+
+				<footer class="text-center text-xs text-[#974e60]">By booking, you agree to our terms of service and salon
+					policies.</footer>
+			</div>
+		</aside>
+	</main>
+	<footer class="opacity-60 my-10 border-t border-gray-200 pt-10">
+		<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 text-center gap-4 justify-items-center mb-12 text-xs">
+			<div class="flex justify-center gap-2">
+				<span class="material-symbols-outlined">payments</span>
+				<span class="text-sm font-bold">Secure Payment</span>
+			</div>
+			<div class="flex justify-center gap-2">
+				<span class="material-symbols-outlined">person_celebrate</span>
+				<span class="text-sm font-bold">Expert Stylists</span>
+			</div>
+			<div class="flex justify-center gap-2">
+				<span class="material-symbols-outlined">health_and_safety</span>
+				<span class="text-sm font-bold">Certified Hygiene</span>
+			</div>
+			<div class="flex justify-center gap-2">
+				<span class="material-symbols-outlined">stars</span>
+				<span class="text-sm font-bold">4.9/5 Rating</span>
+			</div>
+		</div>
+		<p class="text-xs text-center">© 2023 Lumina Beauty Salon. All rights reserved.</p>
+	</footer>
+</body>
+
+</html>
